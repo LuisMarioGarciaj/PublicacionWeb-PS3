@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\practica-PublicacionWeb-PS3.props" />
+</Project>
